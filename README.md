@@ -13,7 +13,7 @@ Jogo de navegador em que o Mario precisa pular o cano que vem na direção dele,
 
 ## Sobre
 
-Projeto de estudo de animação com CSS e detecção de colisão com JavaScript, sem bibliotecas nem build. Não precisa de conta nem chave; abre direto no navegador, no computador ou no celular.
+Projeto de estudo de animação e detecção de colisão com JavaScript, sem bibliotecas nem build. Não precisa de conta nem chave; abre direto no navegador, no computador ou no celular.
 
 | Facilidade de uso | Status |
 |---|---|
@@ -21,10 +21,13 @@ Projeto de estudo de animação com CSS e detecção de colisão com JavaScript,
 
 ## Funcionalidades
 
+- Tela inicial com os controles, botão **Iniciar** e os 5 melhores resultados.
 - Pulo com as setas do teclado, **Espaço**, clique ou toque na tela.
-- Cano e cenário animados em loop.
-- Colisão com o cano encerra o jogo: tudo para e o personagem muda para o sprite de fim de jogo.
-- Para jogar de novo, recarregue a página (F5).
+- Pontuação: cada cano pulado vale 1 ponto, com placar e recorde na tela.
+- A velocidade aumenta a cada ponto.
+- Dois tipos de cano: o baixo e, a partir de 3 pontos, um mais alto.
+- Tela de "Você perdeu!" com a pontuação; o próximo clique ou tecla volta para a tela inicial.
+- Melhores resultados salvos no `localStorage` do navegador.
 
 ## Imagens
 
@@ -56,7 +59,7 @@ Abra http://localhost:8000 (ou abra o `index.html` direto no navegador).
 
 ## Configuração
 
-Não há variáveis de ambiente. Duração do pulo, velocidade do cano e tamanhos são variáveis CSS no início de `css/style.css`.
+Não há variáveis de ambiente. Velocidade, altura e tempo do pulo, chance do cano alto e tamanho do ranking ficam no objeto `CONFIG` no início de `js/script.js`; tamanhos dos elementos são variáveis CSS no início de `css/style.css`.
 
 ## Stack
 

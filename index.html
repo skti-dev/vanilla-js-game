@@ -10,9 +10,43 @@
   </head>
   <body>
     <main class="gameboard" data-value="gameboard">
-      <img src="./images/clouds.png" class="scenery" data-value="scenery" />
-      <img src="./images/mario-gif.gif" class="char" data-value="char" />
-      <img src="./images/mario-pipe.png" class="obstacle" data-value="obstacle" />
+      <img src="./images/clouds.png" class="scenery" data-value="scenery" alt="" />
+      <img src="./images/mario-gif.gif" class="char" data-value="char" alt="" />
+      <div class="obstacle" data-value="obstacle"></div>
+
+      <div class="hud" data-value="hud" hidden>
+        <span>Pontos: <strong data-value="score">0</strong></span>
+        <span>Recorde: <strong data-value="best">0</strong></span>
+      </div>
+
+      <section class="screen" data-value="start-screen">
+        <div class="panel">
+          <h1>Vanilla JS Game</h1>
+          <p class="subtitle">Pule os canos. A cada cano, o jogo fica mais rápido.</p>
+
+          <h2>Controles</h2>
+          <ul class="controls">
+            <li><kbd>Espaço</kbd> ou setas <kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd> para pular</li>
+            <li>Clique ou toque na tela para pular</li>
+            <li><kbd>Enter</kbd> ou o botão abaixo para começar</li>
+          </ul>
+
+          <button type="button" class="start-button" data-value="start-button">Iniciar</button>
+
+          <h2>Melhores resultados</h2>
+          <ol class="ranking" data-value="ranking"></ol>
+          <p class="ranking-empty" data-value="ranking-empty">Nenhuma partida ainda.</p>
+        </div>
+      </section>
+
+      <section class="screen" data-value="gameover-screen" hidden>
+        <div class="panel">
+          <h1>Você perdeu!</h1>
+          <p class="final-score">Pontos: <strong data-value="final-score">0</strong></p>
+          <p class="new-record" data-value="new-record" hidden>Novo recorde!</p>
+          <p class="hint">Clique, toque ou aperte uma tecla para voltar à tela inicial</p>
+        </div>
+      </section>
     </main>
   </body>
 </html>
