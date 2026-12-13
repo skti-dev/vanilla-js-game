@@ -1,41 +1,89 @@
-# vanilla-js-game
+# Vanilla JS Game
 
-[Visitar](https://skti-dev.github.io/vanilla-js-game/)
+Jogo de navegador em que o Mario precisa pular o cano que vem na direção dele, feito com HTML, CSS e JavaScript puro.
 
-![image](https://github.com/skti-dev/vanilla-js-game/assets/38216218/9da1da16-45fc-4995-99c9-7dfde2cc8cad)
+[![Demo](https://img.shields.io/badge/demo-online-2ea44f)](https://skti-dev.github.io/vanilla-js-game/)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-f7df1e?logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML-5-e34f26?logo=html5&logoColor=white)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue)](LICENSE)
 
-Jogo de pular obstáculos com o Mario, feito com HTML, CSS e JavaScript puro (sem bibliotecas nem build).
+![Mario no alto do pulo, passando por cima do cano](docs/images/pulo.png)
 
-Projeto criado com base no vídeo [Manual de Dev](https://youtu.be/r9buAwVBDhA).
+**[Abrir a demo](https://skti-dev.github.io/vanilla-js-game/)** · [Ver outros projetos no hub](https://skti-dev.github.io/portfolio-vue-3/)
 
-## Como jogar
+## Sobre
 
-- O cano vem da direita; pule por cima dele para não bater.
-- **Pular:** qualquer seta do teclado (←, ↑, →, ↓) ou **Espaço**, um clique no tabuleiro ou um toque na tela (celular).
-- Encostou no cano, é fim de jogo: tudo para e o personagem muda para o sprite de game over.
+Projeto de estudo de animação com CSS e detecção de colisão com JavaScript, sem bibliotecas nem build. Não precisa de conta nem chave; abre direto no navegador, no computador ou no celular.
+
+| Facilidade de uso | Status |
+|---|---|
+| Abre e usa | Funcional |
+
+## Funcionalidades
+
+- Pulo com as setas do teclado, **Espaço**, clique ou toque na tela.
+- Cano e cenário animados em loop.
+- Colisão com o cano encerra o jogo: tudo para e o personagem muda para o sprite de fim de jogo.
 - Para jogar de novo, recarregue a página (F5).
 
-## Rodar localmente
+## Imagens
 
-Não há dependências. Basta abrir o `index.html` no navegador ou servir a pasta com qualquer servidor estático, por exemplo:
+| Correndo | Fim de jogo |
+|---|---|
+| ![Mario correndo com o cano se aproximando](docs/images/correndo.png) | ![Mario encostado no cano com o sprite de fim de jogo](docs/images/game-over.png) |
+
+## Como usar
+
+### Online
+
+Abra **https://skti-dev.github.io/vanilla-js-game/** e pule quando o cano se aproximar.
+
+### Rodar localmente
+
+Requisitos: só um navegador. Para servir a pasta por HTTP, opcionalmente, Python 3.
 
 ```bash
-npx serve .
-# ou
+git clone https://github.com/skti-dev/vanilla-js-game.git
+cd vanilla-js-game
 python -m http.server 8000
 ```
 
+Abra http://localhost:8000 (ou abra o `index.html` direto no navegador).
+
+| Comando | O que faz |
+|---|---|
+| `python -m http.server 8000` | Serve os arquivos estáticos na porta 8000 |
+
+## Configuração
+
+Não há variáveis de ambiente. Duração do pulo, velocidade do cano e tamanhos são variáveis CSS no início de `css/style.css`.
+
+## Stack
+
+- HTML5
+- CSS3 (animações e variáveis)
+- JavaScript puro
+
 ## Estrutura
 
-| Caminho | Papel |
-|---|---|
-| `index.html` | tabuleiro com cenário, personagem e obstáculo |
-| `css/style.css` | layout, animações e variáveis (duração do pulo, larguras etc.) |
-| `js/script.js` | controles, laço do jogo e detecção de colisão |
-| `images/` | sprites e cenário |
+```
+├── index.html      # tabuleiro com cenário, personagem e cano
+├── css/            # layout, animações e variáveis
+├── js/             # controles, laço do jogo e colisão
+└── images/         # sprites e cenário
+```
+
+## Créditos e avisos
+
+- Projeto criado com base no vídeo [Manual de Dev](https://youtu.be/r9buAwVBDhA).
+- Os sprites do Mario (`images/mario-gif.gif`, `images/mario-pipe.png` e `images/game-over.webp`) são propriedade da Nintendo, **não** são cobertos pela licença MIT e foram usados apenas para fins de estudo, sem vínculo com a empresa. O mesmo vale para as capturas de tela que os mostram.
 
 ## Licença
 
-O código deste repositório está sob a licença MIT (veja [LICENSE](LICENSE)).
+Código sob a licença MIT. Veja [`LICENSE`](LICENSE).
 
-Os sprites do Mario (`images/mario-gif.gif`, `images/mario-pipe.png` e `images/game-over.webp`) são propriedade da Nintendo, **não** são cobertos pela licença MIT e foram usados apenas para fins de estudo.
+Os sprites do Mario são da Nintendo e **não** são cobertos pela licença MIT (veja "Créditos e avisos").
+
+---
+
+Feito por [Augusto Seabra](https://github.com/skti-dev) · parte do [hub de projetos](https://skti-dev.github.io/portfolio-vue-3/)
