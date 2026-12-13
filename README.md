@@ -79,7 +79,7 @@ Não há variáveis de ambiente. Velocidade, altura e tempo do pulo, chance do c
 ## Créditos e avisos
 
 - Projeto criado com base no vídeo [Manual de Dev](https://youtu.be/r9buAwVBDhA).
-- Os sprites do Mario (`images/mario-gif.gif`, `images/mario-pipe.png` e `images/game-over.webp`) são propriedade da Nintendo, **não** são cobertos pela licença MIT e foram usados apenas para fins de estudo, sem vínculo com a empresa. O mesmo vale para as capturas de tela que os mostram.
+- Os sprites do Mario (`images/mario-gif.gif`, `images/mario-pipe.png`, `images/mario-pipe-body.png`, recortada da anterior, e `images/game-over.webp`) são propriedade da Nintendo, **não** são cobertos pela licença MIT e foram usados apenas para fins de estudo, sem vínculo com a empresa. O mesmo vale para as capturas de tela que os mostram.
 
 ## Licença
 
